@@ -1,9 +1,9 @@
 class Yeet < Formula
   desc "Package your codebase for AI consumption in seconds"
   homepage "https://github.com/j-shelfwood/yeet"
-  url "https://github.com/j-shelfwood/yeet/releases/download/v1.4.0/yeet"
-  version "1.4.0"
-  sha256 "834ed2f7cc2a768525a6c56b202379d81f6e5762d487943a3c1ddbf2a9d635a7"
+  url "https://github.com/j-shelfwood/yeet/releases/download/v1.5.0/yeet"
+  version "1.5.0"
+  sha256 "5289e54d61c2334c52e38bad32cd6fd1f734f8a005b2e9f4dc60ad21cda4d255"
   license "MIT"
 
   depends_on :macos
